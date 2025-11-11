@@ -1,0 +1,186 @@
+@font-face {
+  font-family: "new vazir";
+ src: url("../font/Vazir-Light.eot") format("opentype");
+  src: url("../font/Vazir-Light.ttf") format("opentype");
+  src: url("../font/Vazir-Light.woff") format("opentype");
+  src: url("../font/Vazir-Light.woff2") format("opentype");
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  /*background: radial-gradient(circle, rgba(0, 0, 0, .9) 20%, rgba(227, 24, 24, .9) 120%);*/
+  font-family: "new vazir";
+  background: rgba(204, 204, 204, 0.8);
+}
+
+.login-form--container {
+  background: white;
+  width: 30rem;
+  height: 35rem;
+  position: relative;
+  top: 11rem;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+.login-form {
+  width: 100%;
+  height: 100%;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+}
+
+.header-wrapper {
+  font-size: 30px;
+  color: #e31818;
+}
+
+.text-input {
+  width: 22rem;
+  outline: none;
+  height: 3rem;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-family: "new vazir";
+  padding: 0.5rem 1rem;
+  border: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 0;
+}
+
+.link-wrapper {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+}
+
+.main-wrapper {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.input-username,
+.input-password {
+  width: 100%;
+  height: 4rem;
+  text-align: right;
+  position: relative;
+  margin-top: 0.7rem;
+  /*font-family: Arial, Helvetica, sans-serif;*/
+}
+
+.input-username label,
+.input-password label {
+  position: absolute;
+  top: 8px;
+  right: 1.5rem;
+  color: rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease-in-out;
+}
+
+.text-input {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.input-username i {
+  position: absolute;
+  left: 10px;
+  font-size: 1.5rem;
+  top: 10px;
+  opacity: 0.7;
+}
+
+.input-password i {
+  position: absolute;
+  left: 14px;
+  font-size: 1.5rem;
+  top: 10px;
+  opacity: 0.7;
+}
+
+.label-user.not-empty,
+.label-pass.not-empty {
+  top: -25px;
+}
+
+.btn-wrapper {
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.btn-wrapper .login-btn {
+  width: 100%;
+  outline: none;
+  border: none;
+  font-size: 1.5rem;
+  font-family: "new vazir";
+  padding: 0 0 0.5rem;
+  border-radius: 50px;
+  cursor: pointer;
+  background-color: #e31818;
+  color: white;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-wrapper .login-btn:hover {
+  background-color: #be0e0e;
+}
+
+#checkbox {
+  margin-left: 5px;
+  position: relative;
+  top: 3px;
+}
+
+.forget-password,
+.sign-up {
+  color: #33b5e5;
+}
+
+.forget-password:hover,
+.sign-up:hover {
+  color: #0082a6;
+}
+
+.icon i {
+  padding: 1rem;
+  border-radius: 50%;
+  margin: 0.7rem;
+  color: white;
+  opacity: 0.85;
+  transition: all 0.2s linear;
+}
+
+.icon i:hover {
+  opacity: 1;
+}
+
+.icon .fa-google {
+  background-color: #db4a39;
+}
+
+.icon .fa-facebook-f {
+  padding: 1rem 1.2rem;
+  background-color: #3b5998;
+}
+
+.icon .fa-twitter {
+  background-color: #00acee;
+}

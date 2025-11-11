@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="style/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <title>J - SHOP</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <!--    header info start    -->
+      <div class="header--information">
+        <div class="container">
+          <div class="info-wrapper">
+            <ul class="info--right">
+              <li class="right--user">
+                <a href="#"> <i class="fa fa-users"></i> درباره ما </a>
+              </li>
+            </ul>
+            <ul class="info--left">
+              <li class="left--phone-number">
+                <a href="#" dir="ltr">
+                  <i class="fa fa-phone"></i> +98 123 456 7890
+                </a>
+              </li>
+              <li class="left--email">
+                <a href="#" dir="ltr">
+                  <i class="fa fa-envelope"></i> j.shop@email.com
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!--    header info end     -->
+
+      <!--    header nav start     -->
+      <div class="header--nav">
+        <div class="container">
+          <div class="nav-wrapper">
+            <!--    Login and basket start    -->
+            <div class="nav--login-and-basket">
+              <!--nav basket-->
+              <div class="nav--basket">
+                <div class="qty">0</div>
+                <i class="fa fa-shopping-basket"></i>
+
+                <!-- basket dropdown -->
+                <div class="basket--dropdown">
+                  <!-- product list -->
+
+                  <div class="product-list"></div>
+
+                  <!-- total of product priceses -->
+                  <div class="total-price">
+                    <small>تعداد محصولات <span>(0)</span></small>
+                    <h5>
+                      مجموع قیمت:
+                      <span style="font-family: Arial, Helvetica, sans-serif">
+                        0 </span
+                      >تومان
+                    </h5>
+                  </div>
+
+                  <!-- veiw and pay BTN -->
+                  <div class="basket-btns">
+                    <a href="" class="basket-btn-veiw">سبد خرید</a>
+                    <a href="" class="basket-btn-pay"
+                      >پرداخت
+                      <i
+                        class="fa fa-arrow-circle-left"
+                        style="color: white"
+                      ></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!--nav login-->
+              <div
+                class="nav--login"
+                onclick="location.href='login and sign-up.html'"
+              >
+                <i class="fa fa-sign-in"></i>
+                <span>ورود | ثبت&zwnj;نام</span>
+              </div>
+
+              <!-- nav login responsive icon -->
+              <div
+                class="nav--login-icon"
+                onclick="location.href='login and sign-up.html'"
+              >
+                <i class="fa fa-sign-in"></i>
+              </div>
+            </div>
+            <!--    Login and basket end    -->
+
+            <!--    Logo start    -->
+            <div class="nav--logo">
+              <img
+                src="logoes/main%20logo.png"
+                alt="logo"
+                class="logo--image"
+              />
+            </div>
+            <!--    Logo end    -->
+
+            <!--    Search bar start    -->
+            <div class="nav--search">
+              <input
+                class="search--input"
+                type="text"
+                placeholder="جستجو"
+                name="input-search"
+              />
+              <i class="fa fa-search"></i>
+            </div>
+            <!--    Search bar end    -->
+          </div>
+        </div>
+      </div>
+      <!--    header nav end     -->
+
+      <!--    header menu start     -->
+      <div class="header--menu">
+        <div class="container">
+          <div class="menu-wrapper">
+            <div class="menu--items">
+              <a href="#" class="item active">خانه</a>
+              <div class="phones">
+                <a href="#" class="item">موبایل</a>
+                <div class="phone-brands dropdown">
+                  <a href="#">اپل</a>
+                  <a href="#">سامسونگ</a>
+                  <a href="#">شیائومی</a>
+                  <a href="#">نوکیا</a>
+                  <a href="#">موتورولا</a>
+                </div>
+              </div>
+              <div class="tablets">
+                <a href="#" class="item">تبلت</a>
+                <div class="tablet-brands dropdown">
+                  <a href="#">اپل</a>
+                  <a href="#">مایکروسافت</a>
+                  <a href="#">سامسونگ</a>
+                  <a href="#">شیائومی</a>
+                  <a href="#">ایسوس</a>
+                  <a href="#">لنوو</a>
+                </div>
+              </div>
+              <div class="laptops">
+                <a href="#" class="item">لپ&zwnj;تاپ</a>
+                <div class="laptop-brands dropdown">
+                  <a href="#">اپل</a>
+                  <a href="#">مایکروسافت</a>
+                  <a href="#">دل</a>
+                  <a href="#">لنوو</a>
+                  <a href="#">اچ پی</a>
+                </div>
+              </div>
+              <div class="accessories">
+                <a href="#" class="item">لوازم جانبی</a>
+                <div class="accessories-list dropdown">
+                  <a href="#">هدفون</a>
+                  <a href="#">هندزفری</a>
+                  <a href="#">شارژر</a>
+                  <a href="#">محافظ صفحه نمایش</a>
+                  <a href="#">کیف و کاور</a>
+                </div>
+              </div>
+              <a href="#" class="item">وبلاگ</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--    header menu end     -->
+
+      <!--    header main start     -->
+      <div class="header--main">
+        <div class="container">
+          <div class="main-wrapper">
+            <div class="main--banner">
+              <div class="banner-wrapper active" id="main-banner-1"></div>
+              <div class="banner-wrapper end" id="main-banner-2"></div>
+              <div class="banner-wrapper start" id="main-banner-3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--    header main end     -->
+
+      <!--    header collections start     -->
+      <div class="header--collections">
+        <div class="container">
+          <div class="collections-wrapper">
+            <div class="collection" id="phone-collection">
+              <img src="images/collections%20pic/phone.jpg" />
+              <div class="collection--text-link">
+                <h3>محبوب ترین<br />موبایل ها</h3>
+                <a href="#" class="collection-btn">
+                  خرید<i class="fa fa-arrow-circle-left"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="collection" id="laptop-collection">
+              <img src="images/collections%20pic/laptop.jpg" />
+              <div class="collection--text-link">
+                <h3>محبوب ترین<br />لپتاپ ها</h3>
+                <a href="#" class="collection-btn">
+                  خرید<i class="fa fa-arrow-circle-left"></i>
+                </a>
+              </div>
+            </div>
+            <div class="collection" id="tablet-collection">
+              <img src="images/collections%20pic/tablet.jpg" />
+              <div class="collection--text-link">
+                <h3>محبوب ترین<br />تبلت ها</h3>
+                <a href="#" class="collection-btn">
+                  خرید<i class="fa fa-arrow-circle-left"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--    header collections end     -->
+    </header>
+
+    <main class="main">
+      <!--  main hot deal  -->
+      <div class="main--hot-deal">
+        <div class="container">
+          <div class="hot-deal">
+            <ul class="hot-deal--timer">
+              <li>
+                <h3 id="seconds"></h3>
+                <span>ثانیه</span>
+              </li>
+              <li>
+                <h3 id="minutes"></h3>
+                <span>دقیقه</span>
+              </li>
+              <li>
+                <h3 id="hours"></h3>
+                <span>ساعت</span>
+              </li>
+              <li>
+                <h3 id="days"></h3>
+                <span>روز</span>
+              </li>
+            </ul>
+            <h2>تخفیفات شگفت&zwnj;انگیز به مدت محدود</h2>
+            <p>با دریافت توکن تا <span>%</span>50 تخفیف ویژه</p>
+            <a href="#" class="main--shop-now--btn">برو بریم</a>
+          </div>
+        </div>
+      </div>
+      <!--  main hot deal end  -->
+
+      <!--  main swiper collection  -->
+      <div class="main--swiper-collection">
+        <div class="container">
+          <div class="swiper-collection--wrapper">
+            <!-- title sections -->
+            <div class="swiper--title">
+              <ul class="swiper--title-menu">
+                <li id="all-products" class="active">همه محصولات</li>
+                <li id="phone">موبایل</li>
+                <li id="tablet">تبلت</li>
+                <li id="laptop">لپ&zwnj;تاپ</li>
+                <li id="accessories">لوازم جانبی</li>
+              </ul>
+              <div class="swiper--title-header">
+                <h3>تخفیفات شگفت&zwnj;انگیز</h3>
+              </div>
+            </div>
+
+            <!-- collection section -->
+            <div class="swiper--colection mySwiper">
+              <div class="swiper-wrapper"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--  main swiper collection end  -->
+
+      <!-- main brand logo collection -->
+      <div class="main--brand-collection">
+        <div class="container">
+          <div class="main--brand--logo">
+            <div class="brand--header">
+              <h2>محبوب&zwnj;ترین برند&zwnj;ها</h2>
+            </div>
+            <div class="brand--wrapper">
+              <div class="brand-logo">
+                <img src="images/logo/hp-logo.png" alt="" />
+              </div>
+
+              <div class="brand-logo">
+                <img src="images/logo/lenovo-logo.jpg" alt="" />
+              </div>
+
+              <div class="brand-logo">
+                <img src="images/logo/microsoft-logo.png" alt="" />
+              </div>
+
+              <div class="brand-logo">
+                <img src="images/logo/apple-logo.png" alt="" />
+              </div>
+
+              <div class="brand-logo">
+                <img src="images/logo/monorola-logo.png" alt="" />
+              </div>
+
+              <div class="brand-logo">
+                <img src="images/logo/samsong-logo.jpg" alt="" />
+              </div>
+
+              <div class="brand-logo">
+                <img src="images/logo/xiaomi-logo.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- main brand logo collection end -->
+
+      <!-- main blog -->
+      <div class="main--blog">
+        <div class="container">
+          <div class="main--blog-wrapper">
+            <div class="blog-header">
+              <div class="blog-header--title">
+                <i class="fa fa-circle"></i>
+                <h2>آخرین مقالات</h2>
+              </div>
+
+              <div class="blog-header--go-all">
+                <a href="#">
+                  <p>مشاهده تمام مقالات</p>
+                  <i class="fa fa-arrow-left" style="color: black"></i>
+                </a>
+              </div>
+            </div>
+            <div class="swiper mySwiper">
+              <div class="blog-wrapper swiper-wrapper">
+                <div class="blog-tempelate swiper-slide">
+                  <div class="blog-tempelate--img">
+                    <img src="images/blog pic/blog pic 1.jpg" alt="" />
+                  </div>
+
+                  <div class="blog-template--footer">
+                    <div class="blog-tempelate--text">
+                      <h4>موضوع مقاله</h4>
+                      <p>در اینجا توضیحاتی در مورد موضوع مقاله داده میشود</p>
+                    </div>
+
+                    <div class="blog-template--information">
+                      <div class="information--name">
+                        <i class="fa fa-user-o"></i>
+                        <p>مهدی جلیلیان</p>
+                      </div>
+                      <div class="information--date">
+                        <p>۱۴۰۲/۰۳/۲۴</p>
+                        <i class="fa fa-calendar-check-o"></i>
+                      </div>
+                    </div>
+
+                    <div class="blog-template--btn">
+                      <a href="#">
+                        <p>مطالعه</p>
+                        <i class="fa fa-arrow-circle-o-left"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="blog-tempelate swiper-slide">
+                  <div class="blog-tempelate--img">
+                    <img src="images/blog pic/blog pic 2.jpg" alt="" />
+                  </div>
+
+                  <div class="blog-template--footer">
+                    <div class="blog-tempelate--text">
+                      <h4>موضوع مقاله</h4>
+                      <p>در اینجا توضیحاتی در مورد موضوع مقاله داده میشود</p>
+                    </div>
+
+                    <div class="blog-template--information">
+                      <div class="information--name">
+                        <i class="fa fa-user-o"></i>
+                        <p>مهدی جلیلیان</p>
+                      </div>
+                      <div class="information--date">
+                        <p>۱۴۰۲/۰۳/۲۴</p>
+                        <i class="fa fa-calendar-check-o"></i>
+                      </div>
+                    </div>
+
+                    <div class="blog-template--btn">
+                      <a href="#">
+                        <p>مطالعه</p>
+                        <i class="fa fa-arrow-circle-o-left"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="blog-tempelate swiper-slide">
+                  <div class="blog-tempelate--img">
+                    <img src="images/blog pic/blog pic 3.jpg" alt="" />
+                  </div>
+
+                  <div class="blog-template--footer">
+                    <div class="blog-tempelate--text">
+                      <h4>موضوع مقاله</h4>
+                      <p>در اینجا توضیحاتی در مورد موضوع مقاله داده میشود</p>
+                    </div>
+
+                    <div class="blog-template--information">
+                      <div class="information--name">
+                        <i class="fa fa-user-o"></i>
+                        <p>مهدی جلیلیان</p>
+                      </div>
+                      <div class="information--date">
+                        <p>۱۴۰۲/۰۳/۲۴</p>
+                        <i class="fa fa-calendar-check-o"></i>
+                      </div>
+                    </div>
+
+                    <div class="blog-template--btn">
+                      <a href="#">
+                        <p>مطالعه</p>
+                        <i class="fa fa-arrow-circle-o-left"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="blog-tempelate swiper-slide">
+                  <div class="blog-tempelate--img">
+                    <img src="images/blog pic/blog pic 4.jpg" alt="" />
+                  </div>
+
+                  <div class="blog-template--footer">
+                    <div class="blog-tempelate--text">
+                      <h4>موضوع مقاله</h4>
+                      <p>در اینجا توضیحاتی در مورد موضوع مقاله داده میشود</p>
+                    </div>
+
+                    <div class="blog-template--information">
+                      <div class="information--name">
+                        <i class="fa fa-user-o"></i>
+                        <p>مهدی جلیلیان</p>
+                      </div>
+                      <div class="information--date">
+                        <p>۱۴۰۲/۰۳/۲۴</p>
+                        <i class="fa fa-calendar-check-o"></i>
+                      </div>
+                    </div>
+
+                    <div class="blog-template--btn">
+                      <a href="#">
+                        <p>مطالعه</p>
+                        <i class="fa fa-arrow-circle-o-left"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- main blog end -->
+    </main>
+
+    <footer class="footer">
+      <!-- footer social media -->
+      <div class="footer--social-media">
+        <div class="container">
+          <div class="social-media--wrapper">
+            <div class="right-wrapper">
+              <div class="social-media--text">
+                <h2>ما را در شبکه های اجتماعی دنبال کنید</h2>
+                <p>اطلاع رسانی تخفیف ها محصولات جدید و ارتباط با&zwnj;ما</p>
+              </div>
+            </div>
+
+            <div class="left-wrapper">
+              <div class="social-media--icons">
+                <i
+                  class="fa fa-instagram"
+                  style="color: #e72c80; cursor: pointer"
+                ></i>
+                <i
+                  class="fa fa-youtube-play"
+                  style="color: #ff0000; cursor: pointer"
+                ></i>
+                <i
+                  class="fa fa-facebook-square"
+                  style="color: #0165e1; cursor: pointer"
+                ></i>
+                <i
+                  class="fa fa-whatsapp"
+                  style="color: #28d146; cursor: pointer"
+                ></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- footer social media end -->
+
+      <!-- footer shop benefits -->
+      <div class="footer--shop-benefits">
+        <div class="container">
+          <div class="shop-benefits--wrapper">
+            <div class="benefits--cell compare">
+              <p>مقایسه</p>
+            </div>
+            <div class="benefits--cell installment">
+              <p>خرید اقساطی</p>
+            </div>
+            <div class="benefits--cell origin">
+              <p>تضمین اصالت کالا</p>
+            </div>
+            <div class="benefits--cell return">
+              <p>۷ روز ضمانت بازگشت</p>
+            </div>
+            <div class="benefits--cell delivery">
+              <p>ارسال سریع به سرار کشور</p>
+            </div>
+            <div class="benefits--cell pay">
+              <p>راهنمای خرید</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- footer shop benedits end -->
+
+      <!-- footer main and information -->
+      <div class="footer--main-information">
+        <div class="container">
+          <div class="main-information--wrapper">
+            <div class="information--column">
+              <h4>خدمات</h4>
+              <ul>
+                <li>مشاوره رایگان</li>
+                <li>پشتیبانی</li>
+                <li>تبلیغات</li>
+                <li>خرید سازمانی</li>
+                <li>فروش همکار</li>
+                <li>معرفی به دوستان</li>
+              </ul>
+            </div>
+            <div class="information--column">
+              <h4>راهنما</h4>
+              <ul>
+                <li>تضمین اصالت کالا</li>
+                <li>شرایت عودت کالا</li>
+                <li>نحوه ارسال کالا</li>
+                <li>تخفیف&zwnj;ها</li>
+              </ul>
+            </div>
+            <div class="information--column">
+              <h4>ارتباط با&zwnj;ما</h4>
+              <ul>
+                <li dir="ltr">
+                  <i class="fa fa-map"></i> Khuzestan Province - SBR
+                </li>
+                <li dir="ltr"><i class="fa fa-phone"></i> +098 123 456 7890</li>
+                <li dir="ltr">
+                  <i class="fa fa-envelope"></i> j.shop@email.com
+                </li>
+              </ul>
+            </div>
+            <div class="information--column">
+              <h4>عضویت در خبرنامه</h4>
+              <div class="newsletters--wrapper">
+                <input type="email" id="newsletter " placeholder="ایمیل شما " />
+                <i class="fa fa-chevron-left"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- footer main and information end -->
+
+      <!-- footer copyright -->
+      <div class="footer--copyright">
+        <div class="container">
+          <div class="copyright--wrapper" dir="ltr ">
+            <p>Made by Mehdi Jaliliyan</p>
+            <p>Copyright ©2023 All rights reserved</p>
+          </div>
+        </div>
+      </div>
+      <!-- footer copyright end-->
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js "></script>
+    <script src="programs/ui-functions.js "></script>
+    <script src="programs/database.js "></script>
+    <script src="programs/main.js "></script>
+  </body>
+</html>

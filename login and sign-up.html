@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="style/login and sign-up.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Document</title>
+</head>
+<body>
+
+<div class="login-form--container">
+    <div class="login-form">
+        <header class="header-wrapper">
+            <h2>ورود</h2>
+        </header>
+
+        <main class="main-wrapper">
+            <div class="input-username">
+                <label for="username" class="label-user">نام کاربری</label>
+                <input type="email" class="text-input" id="username">
+                <i class="fa fa-envelope"></i>
+            </div>
+            <div class="input-password">
+                <label for="password" class="label-pass">کلمه عبور</label>
+                <input type="password" class="text-input" id="password">
+                <i class="fa fa-lock"></i>
+            </div>
+            <div class="link-wrapper">
+                <div class="check-box--wrapper">
+                    <input type="checkbox" id="checkbox">
+                    <label for="checkbox">مرا به خاطر بسپار</label>
+                </div>
+                <div class="forget-signup--wrapper">
+                    <a href="#" class="forget-password" style="padding-left: 10px; border-left: 1px solid rgba(0,0,0,.3)">فراموشی
+                        رمز</a>
+                    <a href="#" class="sign-up" style="margin-right: 10px">ثبت نام</a>
+                </div>
+            </div>
+            <div class="btn-wrapper">
+                <button class="login-btn">ورود به سایت</button>
+            </div>
+        </main>
+
+        <footer class="footer-wrapper">
+            <div class="icons-wrapper">
+                <a href="#" class="icon">
+                    <i class="fa fa-google"></i>
+                </a>
+                <a href="#" class="icon">
+                    <i class="fa fa-facebook-f"></i>
+                </a>
+                <a href="#" class="icon">
+                    <i class="fa fa-twitter"></i>
+                </a>
+            </div>
+        </footer>
+    </div>
+</div>
+
+<script src="programs/ui-login-form.js"></script>
+</body>
+</html>
